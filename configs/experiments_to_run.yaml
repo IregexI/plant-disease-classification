@@ -1,0 +1,11 @@
+experiments:
+  - model_name: resnet18
+  - model_name: mobilenet_v3_small
+  - model_name: efficientnet_b0
+  - model_name: convnext_tiny
+  - model_name: vit_b_16
+common:
+  epochs: 10
+  batch_size: 32
+  learning_rate: 0.0003
+  image_size: 224

@@ -1,0 +1,9 @@
+numpy
+pandas
+pillow
+scikit-image
+scikit-learn
+matplotlib
+pyyaml
+torch
+python-docx
